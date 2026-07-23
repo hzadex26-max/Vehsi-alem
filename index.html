@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="az">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="World Explorer — ölkələri, mədəniyyətləri və dünyanı kəşf edin." />
+    <title>World Explorer | Dünyanı kəşf edin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a href="#home" class="logo" aria-label="World Explorer ana səhifə"><span class="logo-mark">◉</span>World<span>Explorer</span></a>
+      <button class="menu-button" aria-label="Menyunu aç" aria-expanded="false"><i></i><i></i></button>
+      <nav class="nav" aria-label="Əsas menyu">
+        <a class="active" href="#home">Ana səhifə</a><a href="#countries">Ölkələr</a><a href="#continents">Qitələr</a><a href="#about">Haqqında</a><a href="#contact">Əlaqə</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> DÜNYA SİZİ GÖZLƏYİR</p>
+          <h1>Hər ölkədə yeni bir <em>hekayə</em> var.</h1>
+          <p>Dünyanın müxtəlif guşələrini, rəngarəng mədəniyyətlərini və unudulmaz mənzərələrini kəşf etməyə başlayın.</p>
+          <a href="#countries" class="primary-button">Ölkələri kəşf et <b>→</b></a>
+          <div class="hero-stats"><div><strong>195</strong><span>ölkə</span></div><div><strong>7</strong><span>qitə</span></div><div><strong>∞</strong><span>kəşf ediləcək an</span></div></div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="globe"><span class="globe-line line-v"></span><span class="globe-line line-h"></span><span class="globe-line line-h second"></span><span class="continent continent-a"></span><span class="continent continent-b"></span><span class="continent continent-c"></span></div>
+          <div class="float-card card-japan"><span>🇯🇵</span><b>Yaponiya</b><small>Asiya</small></div><div class="float-card card-brazil"><span>🇧🇷</span><b>Braziliya</b><small>Cənubi Amerika</small></div>
+        </div>
+      </section>
+
+      <section class="section popular" id="countries">
+        <div class="section-intro"><div><p class="eyebrow dark"><span></span> POPULYAR İSTİQAMƏTLƏR</p><h2>Bu gün hara gedək?</h2></div><a href="#gallery" class="text-link">Bütün ölkələr <span>→</span></a></div>
+        <div class="country-grid" id="popular-grid"></div>
+      </section>
+
+      <section class="map-section" id="continents">
+        <div class="map-copy"><p class="eyebrow"><span></span> DÜNYANI ARAŞDIRIN</p><h2>Xəritədə bir nöqtə seçin.</h2><p>Hər qitə özünəməxsus hekayələr, dadlar və nəfəs kəsən mənzərələr təqdim edir.</p><div class="map-legend"><span><i class="pin-dot"></i> Seçilmiş ölkələr</span><span><i class="outline-dot"></i> 195 ölkə</span></div></div>
+        <div class="world-map" aria-label="Dünya xəritəsi">
+          <svg viewBox="0 0 900 440" role="img" aria-label="Stilizə edilmiş dünya xəritəsi"><g class="land"><path d="M75 95l56-40 85 18 38 45-31 28-21 53-50 4-28-40-38-10z"/><path d="M230 214l38 21 19 67-23 84-29-16-8-69-27-35z"/><path d="M378 80l78-23 70 35 20 82-38 20-8 55-50 52-51-43 9-67-33-42z"/><path d="M522 82l73-21 85 23 96 4 45 54-56 42-61-10-51 29-71-11-43-48z"/><path d="M460 241l57-12 40 39-16 80-51 47-45-32-10-66z"/><path d="M696 286l69-8 56 39-22 63-70 8-39-47z"/><path d="M788 184l48-9 25 29-32 26-42-8z"/></g></svg>
+          <button class="map-pin pin-us" data-country="Kanada" aria-label="Kanada haqqında bax"><span>🇨🇦</span></button><button class="map-pin pin-br" data-country="Braziliya" aria-label="Braziliya haqqında bax"><span>🇧🇷</span></button><button class="map-pin pin-fr" data-country="Fransa" aria-label="Fransa haqqında bax"><span>🇫🇷</span></button><button class="map-pin pin-eg" data-country="Misir" aria-label="Misir haqqında bax"><span>🇪🇬</span></button><button class="map-pin pin-jp" data-country="Yaponiya" aria-label="Yaponiya haqqında bax"><span>🇯🇵</span></button><button class="map-pin pin-au" data-country="Avstraliya" aria-label="Avstraliya haqqında bax"><span>🇦🇺</span></button>
+        </div>
+      </section>
+
+      <section class="section gallery" id="gallery">
+        <div class="section-intro"><div><p class="eyebrow dark"><span></span> ÖLKƏLƏR QALEREYASI</p><h2>Dünyaya pəncərə açın.</h2></div><label class="search"><span>⌕</span><input id="country-search" type="search" placeholder="Ölkə axtarın..." /></label></div>
+        <div class="filters" id="filters"><button class="selected" data-filter="Hamısı">Hamısı</button><button data-filter="Avropa">Avropa</button><button data-filter="Asiya">Asiya</button><button data-filter="Afrika">Afrika</button><button data-filter="Amerika">Amerika</button><button data-filter="Okeaniya">Okeaniya</button></div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </section>
+
+      <section class="about-strip" id="about"><div><p class="eyebrow"><span></span> WORLD EXPLORER HAQQINDA</p><h2>Sərhədlərdən kənar<br />maraq üçün.</h2></div><p>World Explorer fərqli ölkələr haqqında vacib məlumatları sadə və gözəl formada bir araya gətirən rəqəmsal bələdçinizdir.</p><a class="round-arrow" href="#contact">↗</a></section>
+    </main>
+    <footer id="contact"><a href="#home" class="logo"><span class="logo-mark">◉</span>World<span>Explorer</span></a><p>© 2026 World Explorer. Dünyanı maraqla kəşf edin.</p><div><a href="#home">Instagram</a><a href="#home">Facebook</a><a href="mailto:hello@worldexplorer.az">E-poçt</a></div></footer>
+    <dialog id="country-modal" class="country-modal"><button class="close-modal" aria-label="Bağla">×</button><div id="modal-content"></div></dialog>
+    <script src="script.js"></script>
+  </body>
+</html>
